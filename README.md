@@ -3,7 +3,7 @@
 
   <br />
 
-  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahy_Burham-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bahy-burham-572279247)
+  [![LinkedIn](https://img.shields.io/badge/LinkedIn-Bahy_Burham-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bahy-burham)
   [![University](https://img.shields.io/badge/SUBÜ-Mechatronics_Engineering-008080?style=for-the-badge)](https://www.subu.edu.tr/)
   [![Languages](https://img.shields.io/badge/Languages-Arabic_%7C_English_%7C_Turkish-F59E0B?style=for-the-badge)](#)
 </div>
@@ -64,5 +64,5 @@ I am a **Mechatronics Engineering student** at **Sakarya University of Applied S
 
 ### Let's Connect
 
-- **LinkedIn:** [linkedin.com/in/bahy-burham-572279247](https://www.linkedin.com/in/bahy-burham-572279247)
+- **LinkedIn:** [linkedin.com/in/bahy-burham](https://www.linkedin.com/in/bahy-burham)
 - **Location:** Sakarya, Türkiye *(Open to Mechatronics Engineering Internships, 7+1 Workplace Training & R&D Opportunities)*
